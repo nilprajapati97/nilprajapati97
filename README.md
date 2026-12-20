@@ -6,7 +6,7 @@
 
 **Embedded Linux Engineer · Device Drivers · Android Automotive**
 
-[Boot2Kernel](https://github.com/nilprajapati97/02_Boot2Kernel) · [DesignDecode](https://github.com/nilprajapati97/01_DesignDecode) · [Systems Programming](https://github.com/nilprajapati97/11_Class_Training)
+[Boot to Kernel](https://github.com/nilprajapati97/boot-to-kernel) · [Silicon Decoded](https://github.com/nilprajapati97/silicon-decoded) · [Byte Lab](https://github.com/nilprajapati97/byte-lab)
 
 </div>
 
@@ -16,9 +16,9 @@ I’ve spent a decade working with Linux device drivers. In automotive systems, 
 
 | If you’re curious about… | Start here |
 | --- | --- |
-| Why an I²C device fails during probe | [Driver probe failures](https://github.com/nilprajapati97/02_Boot2Kernel/blob/main/04_Drivers/06_I2C_Driver/00_I2C_Protocol/03_Failure_During_Probe.md) |
-| How a CPU interprets an instruction | [CPU architecture and instruction decoding](https://github.com/nilprajapati97/01_DesignDecode/tree/main/01_SingleThreaded_CPU/Architecture) |
-| How to work with bits, pointers and sockets | [C, C++ and TCP/IP exercises](https://github.com/nilprajapati97/11_Class_Training) |
+| Why an I²C device fails during probe | [Driver probe failures](https://github.com/nilprajapati97/boot-to-kernel/blob/main/04_Drivers/06_I2C_Driver/00_I2C_Protocol/03_Failure_During_Probe.md) |
+| How a CPU interprets an instruction | [CPU architecture and instruction decoding](https://github.com/nilprajapati97/silicon-decoded/tree/main/01_SingleThreaded_CPU/Architecture) |
+| How to work with bits, pointers and sockets | [C, C++ and TCP/IP exercises](https://github.com/nilprajapati97/byte-lab) |
 
 ## What I work on
 
