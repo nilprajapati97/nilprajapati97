@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="304" viewBox="0 0 1200 304" role="img" aria-labelledby="title desc">
+<title id="title">Anil Prajapati — Embedded systems engineer</title>
+<desc id="desc">Dark navy systems engineering banner with an abstract silicon circuit and career specialization.</desc>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#101c2a"/><stop offset="1" stop-color="#081019"/></linearGradient>
+<pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#203649" stroke-width="0.8"/></pattern>
+</defs>
+<rect x="1" y="1" width="1198" height="302" rx="18" fill="url(#bg)" stroke="#294050"/>
+<rect x="1" y="1" width="1198" height="302" rx="18" fill="url(#grid)" opacity=".38"/>
+<g font-family="monospace"><text x="48" y="48" font-size="16" fill="#6ed4ba" letter-spacing="2">SYSTEMS ENGINEERING / 10+ YEARS</text>
+<text x="48" y="108" font-family="Arial, Helvetica, sans-serif" font-size="58" font-weight="700" fill="#f1f6fc">Anil Prajapati</text>
+<text x="48" y="150" font-family="Arial, Helvetica, sans-serif" font-size="24" fill="#b8ccdf">Senior Software Engineer · Embedded Linux &amp; Automotive</text>
+<path d="M48 180H736" stroke="#365267"/>
+<text x="48" y="216" font-size="17" fill="#d6e1ec">KERNEL  /  DRIVERS  /  BSP  /  ANDROID AUTOMOTIVE</text>
+<text x="48" y="258" font-family="Arial, Helvetica, sans-serif" font-size="23" fill="#6ed4ba">Engineering closer to the silicon.</text></g>
+<g transform="translate(835 32)" fill="none" stroke="#64d8bd" stroke-width="2">
+<path opacity=".65" d="M0 28H44V76H81M0 65H26V108H81M0 170H35V141H81M0 205H54V172H81M236 76H268V40H308M236 108H291V85H320M236 141H291V172H320M236 172H268V211H308"/>
+<rect x="81" y="54" width="155" height="139" rx="12" fill="#142e3b"/>
+<rect x="102" y="76" width="113" height="95" rx="6" stroke="#426c7c" fill="#0d202b"/>
+<path d="M127 100H190M127 124H190M127 148H176" stroke="#72d9c2"/>
+<g fill="#64d8bd"><circle cx="0" cy="28" r="4"/><circle cx="0" cy="65" r="4"/><circle cx="0" cy="170" r="4"/><circle cx="0" cy="205" r="4"/><circle cx="308" cy="40" r="4"/><circle cx="320" cy="85" r="4"/><circle cx="320" cy="172" r="4"/><circle cx="308" cy="211" r="4"/></g></g>
+</svg>
