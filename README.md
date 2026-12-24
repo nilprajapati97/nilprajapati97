@@ -18,7 +18,7 @@ I enjoy understanding how systems work beneath the abstraction layer, tracing fa
 
 | Repository | What you'll find |
 | :--- | :--- |
-| **[boot-to-kernel](https://github.com/nilprajapati97/boot-to-kernel)** | Embedded Linux and driver engineering notes, with practical [I²C probe debugging](https://github.com/nilprajapati97/boot-to-kernel/blob/main/04_Drivers/06_I2C_Driver/00_I2C_Protocol/03_Failure_During_Probe.md) and bus troubleshooting. |
+| **[embedded-linux-handbook](https://github.com/nilprajapati97/embedded-linux-handbook)** | Embedded Linux and driver engineering notes, with practical [I²C probe debugging](https://github.com/nilprajapati97/embedded-linux-handbook/blob/main/04-device-drivers/06_I2C_Driver/00_I2C_Protocol/03_Failure_During_Probe.md) and bus troubleshooting. |
 | **[silicon-decoded](https://github.com/nilprajapati97/silicon-decoded)** | Computer architecture, instruction decoding, memory models, ALU and CPU datapaths. |
 | **[byte-lab](https://github.com/nilprajapati97/byte-lab)** | Hands-on C/C++, memory and pointer fundamentals, modern C++ features, and POSIX TCP/IP socket programming. |
 
