@@ -1,27 +1,62 @@
 <div align="center">
 
-![Anil Prajapati](https://capsule-render.vercel.app/api?type=waving&color=0:0A1A2E,50:1E3A5F,100:00BFFF&height=170&section=header&text=Anil%20Prajapati&fontSize=46&fontColor=ffffff)
+![Anil Prajapati — Senior Software Engineer, Embedded Linux and Android Automotive](assets/systems-engineering-banner.svg)
 
-`C` · `C++` · `ARM` · `Linux Kernel` · `Yocto` · `AOSP`
+**10+ years of experience · Linux Kernel · Device Drivers · BSP · Android Automotive**
 
-**Embedded Linux Engineer · Device Drivers · Android Automotive**
-
-[Boot to Kernel](https://github.com/nilprajapati97/boot-to-kernel) · [Silicon Decoded](https://github.com/nilprajapati97/silicon-decoded) · [Byte Lab](https://github.com/nilprajapati97/byte-lab)
+[Featured projects](#featured-projects) · [Technical expertise](#technical-expertise) · [Engineering interests](#engineering-interests)
 
 </div>
 
-I’ve spent a decade working with Linux device drivers. In automotive systems, I trace problems across hardware, the kernel and Android. One question I like to start with is *where did the first unexpected result appear?*
+## About
 
-## Explore my work
+I am a senior software engineer working at the intersection of hardware, Linux and Android Automotive. My focus is on low-level software, platform integration and systematic debugging — from board bring-up to user-facing system behavior.
 
-| If you’re curious about… | Start here |
-| --- | --- |
-| Why an I²C device fails during probe | [Driver probe failures](https://github.com/nilprajapati97/boot-to-kernel/blob/main/04_Drivers/06_I2C_Driver/00_I2C_Protocol/03_Failure_During_Probe.md) |
-| How a CPU interprets an instruction | [CPU architecture and instruction decoding](https://github.com/nilprajapati97/silicon-decoded/tree/main/01_SingleThreaded_CPU/Architecture) |
-| How to work with bits, pointers and sockets | [C, C++ and TCP/IP exercises](https://github.com/nilprajapati97/byte-lab) |
+I enjoy understanding how systems work beneath the abstraction layer, tracing failures back to their origin and turning complex findings into practical engineering knowledge.
 
-## What I work on
+## Featured projects
 
-- **Board bring-up** · Boot flow, device trees, driver initialization and power management
-- **Automotive displays** · Following a frame from Android’s graphics stack through the display controller to the panel
-- **Platform integration** · Building Linux images with Yocto and validating changes on target hardware
+| Repository | What you'll find |
+| :--- | :--- |
+| **[boot-to-kernel](https://github.com/nilprajapati97/boot-to-kernel)** | Embedded Linux and driver engineering notes, with practical [I²C probe debugging](https://github.com/nilprajapati97/boot-to-kernel/blob/main/04_Drivers/06_I2C_Driver/00_I2C_Protocol/03_Failure_During_Probe.md) and bus troubleshooting. |
+| **[silicon-decoded](https://github.com/nilprajapati97/silicon-decoded)** | Computer architecture, instruction decoding, memory models, ALU and CPU datapaths. |
+| **[byte-lab](https://github.com/nilprajapati97/byte-lab)** | Hands-on C/C++, memory and pointer fundamentals, modern C++ features, and POSIX TCP/IP socket programming. |
+
+## Technical expertise
+
+| Layer | Focus |
+| :--- | :--- |
+| **Silicon & board** | ARM architectures, hardware interfaces, board bring-up |
+| **Boot & BSP** | Boot flow, device tree, Yocto / BitBake, platform integration |
+| **Linux kernel** | Device drivers, kernel debugging, power management, I²C |
+| **Android Automotive** | AOSP, HAL integration, graphics and display stack |
+| **Systems development** | C, C++, shell scripting, Git, Gerrit, Docker |
+| **Validation** | Log analysis, root-cause investigation, functional and regression testing |
+
+### From hardware to userspace
+
+```mermaid
+flowchart LR
+    A[Hardware / SoC] --> B[Boot & BSP]
+    B --> C[Linux kernel & drivers]
+    C --> D[HAL / Android services]
+    D --> E[Applications & display]
+```
+
+## Engineering interests
+
+- Linux kernel internals and reusable driver design
+- Embedded platform architecture and system performance
+- Android Automotive, display pipelines and virtualization
+- Exploring new domains across embedded systems and low-level software
+- Sharing practical learning resources and collaborating on open-source engineering
+
+---
+
+<div align="center">
+
+**Build with curiosity. Debug with evidence. Engineer with purpose.**
+
+[Browse my public repositories](https://github.com/nilprajapati97?tab=repositories)
+
+</div>
