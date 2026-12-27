@@ -2,83 +2,34 @@
 
 ![Anil Prajapati — Senior Software Engineer, Embedded Linux and Android Automotive](assets/systems-engineering-banner.svg)
 
-### Senior Software Engineer | Embedded Linux & Android Automotive
-
-**10+ Years of Experience · Linux Kernel · Device Drivers · BSP · Display Systems**
-
-[Featured Repositories](#featured-repositories) · [Technical Expertise](#technical-expertise) · [Engineering Interests](#engineering-interests)
+**[Portfolio](https://nilprajapati97.github.io/) · [Résumé (PDF)](https://nilprajapati97.github.io/Anil-Prajapati-Resume.pdf) · [Interactive case studies](https://nilprajapati97.github.io/#cases)**
 
 </div>
 
-## 👨‍💻 About Me
+## Embedded Linux & Android Automotive
 
-I'm **Anil Prajapati**, a Senior Software Engineer with 10+ years of experience in embedded software development, Linux kernel engineering, device drivers and automotive platforms.
+I'm **Anil Prajapati**, a Senior Software Engineer with **10+ years of experience**. I bring up ARM boards, write Linux device drivers and investigate display issues across Android and the kernel.
 
-My work spans hardware bring-up, kernel development, board support packages and Android Automotive integration, with a particular interest in understanding how hardware and software interact across the entire system.
+One question I like to ask when a screen wakes up late is *which step actually took longer?* In [this trace comparison](https://github.com/nilprajapati97/kernel-debugging-lab), the first frame arrives 41 ms late even though the final presentation step takes exactly the same time.
 
-I enjoy investigating complex system failures, tracing execution across software layers and translating engineering experience into practical technical resources.
+## Selected projects
 
-- 🔧 Developing and debugging Linux kernel and device drivers.
-- 🚘 Working on Android Automotive and embedded platform integration.
-- 🖥️ Investigating display pipelines, graphics composition and system performance.
-- 🔬 Exploring processor architecture, kernel internals and virtualization.
-- 📚 Building technical resources for embedded systems engineers.
-- 🌱 Expanding my expertise into new domains of low-level software engineering.
+These self-contained labs use original examples and synthetic traces. You can run the host tests without a development board.
 
-<a name="featured-repositories"></a>
+| Project | What to explore | Checks |
+| :--- | :--- | :--- |
+| [**Linux Driver Lab**](https://github.com/nilprajapati97/linux-driver-lab) | A character device, an I²C temperature sensor and a GPIO interrupt counter, with a Yocto image recipe. | [Module build](https://github.com/nilprajapati97/linux-driver-lab/actions) |
+| [**Automotive Display Stack**](https://github.com/nilprajapati97/automotive-display-stack) | Follow a buffer count error through a C reproducer, compare frame timing and inspect DRM connectors. | [Display tests](https://github.com/nilprajapati97/automotive-display-stack/actions) |
+| [**Kernel Debugging Lab**](https://github.com/nilprajapati97/kernel-debugging-lab) | Find the first change in a resume trace, diagnose a deferred probe and map a symbol to source. | [Trace tests](https://github.com/nilprajapati97/kernel-debugging-lab/actions) |
 
-## 🚀 Featured Repositories
+## Technical writing
 
-### [Embedded Linux Handbook](https://github.com/nilprajapati97/embedded-linux-handbook)
+- [**Embedded Linux Handbook**](https://github.com/nilprajapati97/embedded-linux-handbook) · [Board bring-up](https://github.com/nilprajapati97/embedded-linux-handbook/blob/main/01-board-bringup/01_Custom_Linux_Board_Bringup/README.md) · [I²C probe failures](https://github.com/nilprajapati97/embedded-linux-handbook/blob/main/04-device-drivers/06_I2C_Driver/00_I2C_Protocol/03_Failure_During_Probe.md) · [DRM/KMS](https://github.com/nilprajapati97/embedded-linux-handbook/blob/main/04-device-drivers/03_Peripheral/01_DisplayInternal/03_DRM_KMS_GraphicStack/README.md)
+- [**Silicon Decoded**](https://github.com/nilprajapati97/silicon-decoded) · [How an instruction decoder works](https://github.com/nilprajapati97/silicon-decoded/blob/main/01-single-threaded-cpu/Architecture/04_Decoder.md)
+- [**Byte Lab**](https://github.com/nilprajapati97/byte-lab) · [Bit operations and optimization in C](https://github.com/nilprajapati97/byte-lab/blob/main/01-c-programming/CodeOptimization/README.md)
 
-A comprehensive engineering reference covering embedded Linux development, from board initialization to kernel debugging and peripheral integration.
-
-**Key areas**
-
-- Board bring-up, bootloaders and BSP development
-- Linux kernel internals and memory management
-- Device drivers and device tree
-- Interrupt handling and kernel synchronization
-- Display, camera and multimedia subsystems
-- Kernel debugging and troubleshooting
-
-**Recommended reading**
-
-- [Custom Linux Board Bring-up](https://github.com/nilprajapati97/embedded-linux-handbook/blob/main/01-board-bringup/01_Custom_Linux_Board_Bringup/README.md)
-- [Debugging I²C Driver Probe Failures](https://github.com/nilprajapati97/embedded-linux-handbook/blob/main/04-device-drivers/06_I2C_Driver/00_I2C_Protocol/03_Failure_During_Probe.md)
-- [DRM/KMS Graphics Stack](https://github.com/nilprajapati97/embedded-linux-handbook/blob/main/04-device-drivers/03_Peripheral/01_DisplayInternal/03_DRM_KMS_GraphicStack/README.md)
-
----
-
-### [Silicon Decoded](https://github.com/nilprajapati97/silicon-decoded)
-
-An exploration of computer architecture and operating system design, connecting processor behavior with low-level software execution.
-
-**Key areas**
-
-- CPU architecture and instruction execution
-- Instruction decoding and processor datapaths
-- Memory models and ALU design
-- Operating system scheduling
-- Interrupt handling and kernel design
-
-[Explore Instruction Decoder Architecture →](https://github.com/nilprajapati97/silicon-decoded/blob/main/01-single-threaded-cpu/Architecture/04_Decoder.md)
-
----
-
-### [Byte Lab](https://github.com/nilprajapati97/byte-lab)
-
-A hands-on collection of systems programming concepts, implementation examples and exercises for developing strong low-level programming fundamentals.
-
-**Key areas**
-
-- C and modern C++ programming
-- Pointers, memory management and data structures
-- Bit manipulation and code optimization
-- Multithreading and concurrency
-- Linux system programming and POSIX networking
-
-[Explore Code Optimization Techniques →](https://github.com/nilprajapati97/byte-lab/blob/main/01-c-programming/CodeOptimization/README.md)
+<details>
+<summary><strong>Technical expertise, architecture diagrams and debugging approach</strong></summary>
 
 <a name="technical-expertise"></a>
 
@@ -205,20 +156,8 @@ I'm continuously exploring opportunities to deepen and broaden my expertise in t
 
 I'm also interested in applying my embedded engineering experience to emerging domains, exploring new hardware platforms and collaborating on challenging systems software projects.
 
-## 🤝 Let's Connect
-
-I'm open to technical discussions, knowledge sharing and collaboration in embedded Linux, automotive software, kernel development and low-level systems engineering.
-
-[**GitHub Profile**](https://github.com/nilprajapati97) · [**Explore My Repositories**](https://github.com/nilprajapati97?tab=repositories)
+</details>
 
 ---
 
-<div align="center">
-
-**Anil Prajapati**
-
-*Senior Software Engineer · Embedded Linux & Android Automotive*
-
-**Understanding hardware. Engineering software. Debugging systems.**
-
-</div>
+[Engineering portfolio](https://nilprajapati97.github.io/) · [Professional experience](https://nilprajapati97.github.io/#experience) · [All public repositories](https://github.com/nilprajapati97?tab=repositories)
