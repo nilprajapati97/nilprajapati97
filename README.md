@@ -158,6 +158,12 @@ I'm also interested in applying my embedded engineering experience to emerging d
 
 </details>
 
+## Contact
+
+- **Email:** [nil.prajapati091130@gmail.com](mailto:nil.prajapati091130@gmail.com)
+- **Phone:** [+91 72046 80206](tel:+917204680206)
+- **Location:** Pune, India
+
 ---
 
 [Engineering portfolio](https://nilprajapati97.github.io/) · [Professional experience](https://nilprajapati97.github.io/#experience) · [All public repositories](https://github.com/nilprajapati97?tab=repositories)
