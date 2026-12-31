@@ -7,9 +7,9 @@
 </defs>
 <rect x="1" y="1" width="1198" height="302" rx="18" fill="url(#bg)" stroke="#294050"/>
 <rect x="1" y="1" width="1198" height="302" rx="18" fill="url(#grid)" opacity=".38"/>
-<g font-family="monospace"><text x="48" y="48" font-size="16" fill="#6ed4ba" letter-spacing="2">SYSTEMS ENGINEERING / 10+ YEARS</text>
+<g font-family="monospace"><text x="48" y="48" font-size="16" fill="#6ed4ba" letter-spacing="2">SYSTEMS ENGINEERING / 9+ YEARS</text>
 <text x="48" y="108" font-family="Arial, Helvetica, sans-serif" font-size="58" font-weight="700" fill="#f1f6fc">Anil Prajapati</text>
-<text x="48" y="150" font-family="Arial, Helvetica, sans-serif" font-size="24" fill="#b8ccdf">Senior Software Engineer · Embedded Linux &amp; Automotive</text>
+<text x="48" y="150" font-family="Arial, Helvetica, sans-serif" font-size="24" fill="#b8ccdf">Associate Architect · Embedded Linux &amp; Automotive</text>
 <path d="M48 180H736" stroke="#365267"/>
 <text x="48" y="216" font-size="17" fill="#d6e1ec">KERNEL  /  DRIVERS  /  BSP  /  ANDROID AUTOMOTIVE</text>
 <text x="48" y="258" font-family="Arial, Helvetica, sans-serif" font-size="23" fill="#6ed4ba">Engineering closer to the silicon.</text></g>
