@@ -1,14 +1,14 @@
 <div align="center">
 
-![Anil Prajapati — Senior Software Engineer, Embedded Linux and Android Automotive](assets/systems-engineering-banner.svg)
+![Anil Prajapati — Associate Architect, Embedded Linux and Android Automotive](assets/systems-engineering-banner.svg)
 
-**[Portfolio](https://nilprajapati97.github.io/) · [Résumé (PDF)](https://nilprajapati97.github.io/Anil-Prajapati-Resume.pdf) · [Interactive case studies](https://nilprajapati97.github.io/#cases)**
+**[Portfolio](https://nilprajapati97.github.io/) · [ATS Résumé (PDF)](https://nilprajapati97.github.io/Anil-Prajapati-Resume.pdf) · [Linux Architect Résumé (PDF)](https://nilprajapati97.github.io/Anil-Prajapati-Linux-Architect-Resume.pdf) · [Interactive case studies](https://nilprajapati97.github.io/#cases)**
 
 </div>
 
 ## Embedded Linux & Android Automotive
 
-I'm **Anil Prajapati**, a Senior Software Engineer with **10+ years of experience**. I bring up ARM boards, write Linux device drivers and investigate display issues across Android and the kernel.
+I'm **Anil Prajapati**, an Associate Architect at KPIT Technologies, Pune, with **9+ years of experience**. I bring up ARM boards, write Linux device drivers and investigate display issues across Android and the kernel. My current assignment is Linux-side automotive platform integration for Panasonic.
 
 One question I like to ask when a screen wakes up late is *which step actually took longer?* In [this trace comparison](https://github.com/nilprajapati97/kernel-debugging-lab), the first frame arrives 41 ms late even though the final presentation step takes exactly the same time.
 
